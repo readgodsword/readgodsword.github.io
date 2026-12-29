@@ -220,6 +220,82 @@ el:{title:"Διαβάζετε τον Λόγο του Θεού καθημεριν
 "jv":{title:"Wacanen Sabdané Gusti Allah saben dina",lang:"Basa",start:"Tanggal miwiti",day:"Dina",of:"saka 365",mark:"Tandhani wis diwaca",ok:"Wis diwaca ✓",read:"Wis diwaca",today:"Bali menyang dina iki",prog:n=>"Wis diwaca: "+n+" / 365",prev:"Sadurungé",next:"Sabanjuré",note:"Jadwal maca Alkitab setaun, 365 dina.",local:"Tandha mung disimpen ing piranti iki",go:"Bab dina iki",who:"Proyek pribadi, dudu situs resmi. Jeneng buku-buku Alkitab kaya ing jw.org.",exp:"Simpen salinan tandhaku",imp:"Balèkna",bad:"File iki dudu salinan sing bener."},
 "su":{title:"Baca Firman Allah unggal poé",lang:"Basa",start:"Tanggal ngamimitian",day:"Poé",of:"tina 365",mark:"Tandaan geus dibaca",ok:"Geus dibaca ✓",read:"Geus dibaca",today:"Balik ka poé ieu",prog:n=>"Geus dibaca: "+n+" / 365",prev:"Saméméhna",next:"Saterusna",note:"Jadwal maca Alkitab sataun, 365 poé.",local:"Tanda ngan disimpen dina alat ieu",go:"Pasal poé ieu",who:"Proyék pribadi, lain situs resmi. Ngaran buku-buku Alkitab saperti di jw.org.",exp:"Simpen salinan tanda kuring",imp:"Balikkeun",bad:"File ieu lain salinan nu bener."},
 "mt":{title:"Aqra l-Kelma t’Alla kuljum",lang:"Lingwa",start:"Data tal-bidu",day:"Jum",of:"minn 365",mark:"Immarka bħala moqri",ok:"Moqri ✓",read:"Moqri",today:"Lura għal-lum",prog:n=>"Moqri: "+n+" / 365",prev:"Ta’ qabel",next:"Li jmiss",note:"Qari annwali tal-Bibbja, 365 jum.",local:"Il-marki jinżammu fuq dan l-apparat biss",go:"Il-kapitlu tal-lum",who:"Proġett personali, mhux websajt uffiċjali. L-ismijiet tal-kotba tal-Bibbja huma bħal fuq jw.org.",exp:"Żomm kopja tal-marki tiegħi",imp:"Irrestawra",bad:"Dan il-fajl mhuwiex kopja valida."}};
+// languages without a full menu: the words found on jw.org (title, language, day, today, chapter, tick); the rest stays in the device language
+const W={"ay":["Biblia liytʼañataki programa","","","Jichhüru","Capítulo","Chimpt’xañamawa"],
+"bci":["Biblu'n nun kannganlɛ'n i siesielɛ","Aniɛn","Cɛn","Andɛ","Ndɛ tre",""],
+"bas":["","Hilémb","Kel","Len","Pes",""],
+"bbc":["Jadwal Panjahaion Bibel","Bahasa","Ari","Sadari on","Bindu","Ceklis ma"],
+"bem":["Programu ya Kubelenga Baibolo","Ululimi","Ubushiku","Lelo","Icipandwa","Mulecongapo"],
+"bi":["Program Blong Ridim Baebol","Lanwis","Dei","Tede","Japta","Tikim"],
+"bcl":["Iskedyul sa Pagbasa sa Bibliya","Lengguwahe","Aldaw","Ngunyan","Kapitulo","Lagan nin tsek"],
+"tso-mz":["Xiyimiso xa Kulerha Bibele","Lirimi","Siku","Namuntlha","Ndzima","Markara"],
+"ny":["Ndandanda Yowerengera Baibulo","Chinenero","Tsiku","Lero","Chaputala","Chongani"],
+"tog":["Ndondomeku Yakuŵerenge Bayibolu","Chineneru","Zuŵa","Msanawale","Chaputala","Muchongengi"],
+"toi":["Mulongo Wakubala Bbaibbele","Mwaambo","Buzuba","Sunu","Cibalo","Amukkwenyune"],
+"crs":["Progranm pour lektir Labib","Langaz","Zour","Ozordi","Sapit","Tik"],
+"ada":["Baiblo Kanemi He Blɔ Nya tomi","Gbi","Ligbi","Mwɔnɛ ɔ","Yi","Mo kadi"],
+"ee":["Biblia Xexlẽ Ƒe Ɖoɖowɔɖi","Gbegbɔgblɔ","Ŋkeke","Egbe","Ta","De dzesii"],
+"fj":["iTuvatuva ni Wili iVolatabu","Vosa","Siga","Nikua","Wase","Tikitaka"],
+"gaa":["Biblia Kanemɔ He Gbɛjianɔtoo","Wiemɔ","Gbi","Ŋmɛnɛ","Yitso","Kadimɔ"],
+"gil":["","Taetae","Bong","Te Bong aei","Te mwakoro",""],
+"guw":["Tito-to-Whinnu Biblu Hihia Tọn","Ogbè","Azán","Egbé","Weta","Basi ohia"],
+"gug":["Prográma jalee hag̃ua la Biblia","Idióma","Día","Estedía","Kapítulo","Emarka"],
+"hil":["Iskedyul sa Pagbasa sing Biblia","Lenguahe","Adlaw","Subong","Kapitulo","Butangi sing tsek"],
+"ho":["Baibel Duahiduahi Program","Gado","Dina","Hari","Karoa","Makaia"],
+"kbp":["Bibl kalʋʋ ɖʋtʋ","Kʋnʋŋ","","Sɔnɔ","",""],
+"ksw":["တၢ်ဖးလံာ်စီဆှံ တၢ်ရဲၣ်တၢ်ကျဲၤ","ကျိာ်","နံၤ","တနံၤအံၤ","",""],
+"kwy":["Programa ya Ntangilu a Bibila","Ndinga","Lumbu","Unu","Kapu","Sia sinsu"],
+"kg":["Manaka ya Kutanga Biblia","Ndinga","Kilumbu","Bubu","Kapu","Tula kidimbu"],
+"ki":["Mũtaratara wa Gũthoma Bibilia","Thiomi","Mũthenya","Ũmũthĩ","Gĩcunjĩ",""],
+"lu":["Mpangiko ya Butangi bwa Bible","Ludimi","Difuku","Dyalelo","Shapita","Sobola’po"],
+"run":["Urutonde rwo gusoma Bibiliya","Ururimi","Umusi","Uno musi","Ikigabane","Shirako akamenyetso"],
+"kri":["Baybul Ridin Shɛdul","Langwej","De","Tide","Chapta","Kɔrɛkt"],
+"kj":["Elandulafano lokulesha Ombiibeli","Elaka","Efiku","Nena","Etukulwa","Pa po okangobe"],
+"ln":["Programɛ ya botángi ya Biblia","Monɔkɔ","Mokolo","Lelo","Mokapo","Tyá elembo"],
+"lg":["Enteekateeka y'Okusoma Bayibuli","Olulimi","Olunaku","Leero","Essuula","Teeka akabonero"],
+"luo":["Chenro mar Somo Muma","Dhok","Odiechieng’","Kawuono","Sula","Chwo tik"],
+"vmw":["Eprograma ya Omusoma Biibiliya","Nttaava","Nihiku","Olelo","Ekapiitulu","Muheleke ekanyeryo"],
+"mgr":["Utantiko wa Kubelenga Baibo","Lulimi","Uwanda","Ilelo","Cipande","Congini"],
+"yua":["U programail u xookil le Bibliaoʼ","Idioma","Kʼiin","Bejlaʼeʼ","Capítulo","Ka marcartik"],
+"mos":["Biiblã kareng na-kẽndre","Buud-gomde","Daar","Rũndã","Sak",""],
+"nr":["Ihlelo Lokufunda IBhayibheli","Ilimi","Ilanga","Namhlanjesi","Isahluko","Yenza itshwayo"],
+"nd":["Uhlelo lokubala IBhayibhili","Ulimi","Usuku","Lamuhla","Isahluko","Faka ukhwetshu"],
+"nzi":["Baebolo Ɛgengalɛ Ngyehyɛleɛ","Aneɛ","Kenle","Ɛnɛ","Tile","Yɛ ye nzonlɛ"],
+"om":["Sagantaa Macaafa Qulqulluu Dubbisuuf Gargaaru","Afaan","Guyyaa","Harʼa","Boqonnaa","Mallattoo irratti godhi"],
+"pag":["Eskedyul ed Panagbasa na Biblia","Lenguahe","Agew","Natan","Kapitulo","I-check"],
+"pap":["Programa di Lesamentu di Beibel","Idioma","Dia","Awe","Kapítulo","Pone un marka"],
+"pon":["Koasoandi ong Wadawad en Paipel","Lokaia","Rahn","Rahnwet","","Checkla"],
+"que":["Bibliata leyinapaq progräma","Idiöma","Junaq","Kanan","Capítulo","Señalta churë"],
+"quy":["Bibliata imaynata ñawinchanapaq yanapakuy","Ima rimaypi","Punchaw","Kunanpaq","Capitulo","Marcata churaykuy"],
+"qu":["Bibliata leenapaj wakichikusqan","Uj parlayta ajllay","Día","Kunanpaj","Capítulo","Raqhaykuy"],
+"quz":["Bibliata leenapaq programa","Simi","P’unchay","Kunan","Capítulo","Marcay"],
+"sm":["Faasologa mo le Faitauga Tusi Paia","Gagana","Aso","Aso Nei","Mataupu","Ia faailoga"],
+"sg":["Kapa ti dikongo Bible","Yanga ti kodro","Lâ","Laso","Chapitre","Sara signe"],
+"seh":["Ndandanda Yakuleri Bhibhlya","Cilongero","Ntsiku","Lero","Kapitulu","Ikhani cidzindikiro"],
+"nso":["Lenaneo la go Bala Beibele","Leleme","Letšatši","Lehono","Kgaolo","Swaya"],
+"nso-x-spl":["Letheto la go Bala Baebele","Mmolabolo","Letšatši","Lekgono","Karoganyo",""],
+"loz":["Tomahanyo ya Kubala Bibele","Puo","Lizazi","Kacenu","Kauhanyo","Mu li laitele"],
+"st-za":["Lenaneo la ho bala Bibele","Dipuo","Letsatsi","Kajeno","Kgaolo","Tshwaya"],
+"st":["Kemiso ea ho Bala Bibele","Puo","Letsatsi","Kajeno","Khaolo","Li tšoae"],
+"srn":["Schema fu leisi Bijbel","Tongo","Dei","Tide","Kapitel","Poti wan marki"],
+"ss":["Luhlelo Lwekufundza LiBhayibheli","Lulwimi","Lusuku","Lamuhla","Sehluko","Maka"],
+"ty":["Porotarama no te taioraa Bibilia","Reo","Mahana","Teie mahana","Pene","A tapao"],
+"tdt":["Programa atu lee Bíblia","Língua","Loron","Ohin","Kapítulu","Tau marka"],
+"ti":["መደብ ንባብ መጽሓፍ ቅዱስ","ቋንቋ","መዓልቲ","ሎሚ","ምዕራፍ",""],
+"tiv":["Aaven a Ôron Bibilo","Zwa","Iyange","Nyian","Ityough","Ta hwange"],
+"tpi":["Baibel Ritim Sediul","Tokples","De","Tude","Sapta","Tikim boks"],
+"to":["Taimi-Tēpile ki he Lau Tohi Tapú","Lea","ʻAho","‘Ahó Ni","Vahe","Tiki‘i"],
+"lua":["Programe wa dibala dia Bible","Muakulu","Dituku","Lelu","Nshapita","Wele kamanyinu"],
+"ts":["Xiyimiso Xa Ku Hlaya Bibele","Ririmi","Siku","Namuntlha","Ndzima","Fungha"],
+"tn":["Thulaganyo ya Mmalo wa Baebele","Puo","Letsatsi","Gompieno","Kgaolo","Tshwaya"],
+"tum":["Ndondomeko ya Kuŵazga Baibolo","Chiyowoyero","Zuŵa","Mwahuno","Mutu","Chongani"],
+"tvl":["","`Gana","Aso","Aso Nei","Mataupu",""],
+"tw":["Bible Akenkan Nhyehyɛe","Kasa","Da","Ɛnnɛ","Ti","Hyɛ no agyirae"],
+"umb":["Esokiyo Lioku Tanga Embimbiliya","","Eteke","Etaili","Ocipama",""],
+"ve":["Mbekanyo ya Muvhalo wa Bivhili","Luambo","Ḓuvha","Ṋamusi","Ndima","Ni swaye"],
+"wls":["","Lea","ʼAho","ʼAho nei","Kapite",""],
+"war":["Eskedyol ha Pagbasa han Biblia","Yinaknan","Adlaw","Yana","Kapitulo","I-tsek"],
+"yao":["Ndandanda ja Kuŵalanga Baibulo","Ciŵeceto","Lisiku","Lelo","Chaputala",""]};
 const NM={"da": "Dansk", "de": "Deutsch", "el": "Ελληνικά", "en": "English", "es": "Español", "fr": "Français", "it": "Italiano", "nl": "Nederlands", "no": "Norsk", "pl": "Polski", "pt": "Português", "ro": "Română", "ru": "Русский", "sv": "Svenska", "uk": "Українська", "ja": "日本語", "zh-Hans": "中文（简体）", "zh-Hant": "中文（繁體）"};
 const $=i=>document.getElementById(i),KEY="rgwd1",now=new Date();
 let X=null,lang="en",ui="en"; // X: books.json, code -> [own name, English name, right-to-left, 66 names from jw.org]
@@ -238,6 +314,7 @@ const sys=()=>{ // first of the system's languages that the page has
 const SAME={swc:"sw","yue-hant":"zh-Hant","yue-hans":"zh-Hans","uz-cyrl":"uz-latn"};
 const menu=c=>T[c]?c:SAME[c]||(T[c.split("-")[0]]?c.split("-")[0]:null);
 const pickLang=()=>{const o=sys();lang=s.pick&&(B[s.pick]||T[s.pick]||X?.[s.pick]||!X)?s.pick:o;ui=menu(lang)||menu(o)||"en"};
+const text=()=>{const t={...T[ui]},w=menu(lang)?null:W[lang];if(w)["title","lang","day","today","go","mark"].forEach((k,i)=>{if(w[i])t[k]=w[i]});if(w){t.prog=n=>"✓ "+n+" / 365";if(w[0])t.note="";if(w[2]){t.of="/ 365";t.start=w[2]+" 1"}if(w[5])t.ok="✓"}return t};
 const tidy=()=>{[Y,M,D]=s.from.split("-").map(Number);M--;s.done=Object.keys(s.m).filter(d=>s.m[d][0]).map(Number)};
 try{const o=JSON.parse(localStorage.getItem(KEY)||"{}");for(const k of["pick","m"])if(o[k])s[k]=o[k];
   if(/^\d{4}-\d\d-\d\d$/.test(o.from))s.from=o.from;
@@ -274,7 +351,7 @@ function links(t){ // one link per book of the day, to the first chapter to read
     a.target="_blank";a.rel="noopener";a.textContent=(p.length>1?t.go+" · "+B[lang][b]:t.go)+" ↗";$("go").append(a)}}
 const own=c=>NM[c]||X?.[c]?.[0]||c;
 function draw(){
-  const t=T[ui];document.documentElement.lang=ui;document.documentElement.dir=/^(ar|he|fa|ur)$/.test(ui)?"rtl":"ltr";
+  const t=text();document.documentElement.lang=ui;document.documentElement.dir=/^(ar|he|fa|ur)$/.test(ui)?"rtl":"ltr";
   $("title").textContent=t.title;$("l-lang").textContent=t.lang;$("l-start").textContent=t.start;$("lang").textContent=own(lang)+" ▾";
   $("start").value=s.from;
   const on=s.done.includes(cur);
@@ -306,7 +383,7 @@ function langs(){ // code, own name, text to search: own name, English name, nam
 function show(){const q=plain($("q").value.trim());$("ll").textContent="";
   for(const [c,n,x,en] of all)if(!q||x.includes(q)){const b=document.createElement("button");b.dataset.c=c;b.setAttribute("aria-pressed",c==lang);
     const i=document.createElement("small");i.textContent=en&&en!=n?en:"";const w=document.createElement("span");w.textContent=n;b.append(w,i);$("ll").append(b)}}
-$("lang").onclick=()=>{$("q").value="";$("q").placeholder=T[ui].lang+"…";$("q").setAttribute("aria-label",T[ui].lang);langs();$("dlg").showModal();$("ll").scrollTop=0;$("x").focus()};
+$("lang").onclick=()=>{$("q").value="";$("q").placeholder=text().lang+"…";$("q").setAttribute("aria-label",text().lang);langs();$("dlg").showModal();$("ll").scrollTop=0;$("x").focus()};
 $("q").oninput=show;$("x").onclick=()=>$("dlg").close();$("dlg").onclick=e=>{if(e.target==$("dlg"))$("dlg").close()};
 $("ll").onclick=e=>{const b=e.target.closest("button");if(!b)return;s.pick=b.dataset.c==sys()?null:b.dataset.c;pickLang();keep();$("dlg").close();draw()};
 // Backup: a small file the reader keeps. Restoring takes its start date and brings back every tick of the file; ticks already here stay.
@@ -319,7 +396,7 @@ $("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;
   try{if(f.size>1e6)throw 0;const o=JSON.parse(await f.text()),[y,m,d]=/^\d{4}-\d\d-\d\d$/.test(o.from)?o.from.split("-").map(Number):[];
     const w=new Date(y,m-1,d);if(o.app!="read-gods-word"||w.getMonth()!=m-1||w.getDate()!=d||y<2000||!o.m||typeof o.m!="object")throw 0;
     for(const [k,v] of Object.entries(o.m))if(/^\d{1,5}$/.test(k)&&+k>=1&&+k<=MAX&&Array.isArray(v)&&v[0]&&Number.isFinite(v[1])&&!s.m[k]?.[0])s.m[+k]=[1,v[1]];
-    s.from=o.from;tidy();save();goto(today());draw();$("msg").textContent="✓ "+T[ui].prog(s.done.filter(x=>cyc(x)==cyc(cur)).length)}
+    s.from=o.from;tidy();save();goto(today());draw();$("msg").textContent=(menu(lang)?"✓ ":"")+text().prog(s.done.filter(x=>cyc(x)==cyc(cur)).length)}
   catch(x){$("msg").textContent=T[ui].bad}
   e.target.value=""};
 $("start").onchange=e=>{if(!e.target.value||!e.target.validity.valid)return;s.from=e.target.value;tidy();save();goto(today());draw()};
