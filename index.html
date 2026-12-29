@@ -215,10 +215,12 @@ const LOC={no:"nb",cat:"ca",tl:"fil"};
 const fmt=(t,o)=>new Intl.DateTimeFormat([LOC[ui]||ui,ui=="ht"?"fr":"en"],{calendar:"gregory",...o}).format(t);
 // jw.org's own language codes; books.json has the others
 const JW={"fr":"F","en":"E","da":"D","es":"S","ro":"M","de":"X","it":"I","pt":"T","nl":"O","sv":"Z","no":"N","pl":"P","ru":"U","uk":"K","el":"G","ja":"J","zh-Hans":"CHS","zh-Hant":"CH"};
+// languages with the Study Bible on jw.org, 29 December 2026; the others open the regular edition
+const STUDY=new Set("fr en da es ro de it pt pt-pt nl sv no pl ru uk ja zh-Hans zh-Hant et fi hi hu id ko ml ta th tl tt".split(" "));
 function links(t){ // one link per book of the day, to the first chapter to read; phones that have JW Library open it there
   const c=JW[lang]||X?.[lang]?.[4],p=PLAN[(cur-1)%365].split(";");$("go").textContent="";if(!c)return;
   for(const x of p){const [b,ch="1"]=x.split(" "),[,k,v]=ch.match(/^(\d+)(?::(\d+)–)?/),a=document.createElement("a");
-    a.href="https://www.jw.org/finder?srcid=jwlshare&wtlocale="+c+"&prefer=lang&pub=nwt&bible="+String(+b+1).padStart(2,"0")+k.padStart(3,"0")+(v||"1").padStart(3,"0");
+    a.href="https://www.jw.org/finder?srcid=jwlshare&wtlocale="+c+"&prefer=lang&pub="+(STUDY.has(lang)?"nwtsty":"nwt")+"&bible="+String(+b+1).padStart(2,"0")+k.padStart(3,"0")+(v||"1").padStart(3,"0");
     a.target="_blank";a.rel="noopener";a.textContent=(p.length>1?t.go+" · "+B[lang][b]:t.go)+" ↗";$("go").append(a)}}
 const own=c=>NM[c]||X?.[c]?.[0]||c;
 function draw(){
